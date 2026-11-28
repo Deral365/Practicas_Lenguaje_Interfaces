@@ -39,6 +39,6 @@
   
 # Unidad 4 — Prácticas (Lenguajes de Interfaz)
 * [Práctica 1 — Posicionamiento del cursor y cambio de colores en consola:](./Practica1-4/Project1/hola.asm)
-* [Práctica 2 — Programación híbrida entre C y ensamblador:](./Practica2-4/Project1/hola.asm)
+* [Práctica 2 — Programación híbrida entre C y ensamblador:](./main (23).c)
 * [Práctica 2 — Codigo C](./Practica2-4/Project1/Debug/main(23).obj)
 * [Práctica 3 — Consulta de unidades de almacenamiento y detección de una nueva unidad:](./Practica3-4/Project1/hola.asm)
